@@ -19,7 +19,7 @@ A local, AI-powered analytics agent capable of querying and visualizing the NYC 
 ##  How to Run
 1.  **Install Dependencies:**
     ```bash
-    uv add langchain langgraph duckdb gradio pandas matplotlib seaborn python-dotenv openai
+    uv sync
     ```
 2.  **Setup Database:**
     ```bash
