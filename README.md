@@ -17,16 +17,20 @@ A local, AI-powered analytics agent capable of querying and visualizing the NYC 
 * **Visualization:** Matplotlib & Seaborn
 
 ##  How to Run
-1.  **Install Dependencies:**
+
+1.  **Clone repo and download the dataset**
+    Clone this repository and download the dataset from kaggle. Place it in the same directory as this repo and rename it to nyc_311.csv
+
+2.  **Install Dependencies:**
     ```bash
     uv sync
     ```
-2.  **Setup Database:**
+3.  **Setup Database:**
     ```bash
     python database.py   # Loads CSV into DuckDB
     python preprocess.py # Cleans data, creates indices, and pre-calculates features
     ```
-3.  **Run Agent:**
+4.  **Run Agent:**
     ```bash
     uv run app.py
     ```
